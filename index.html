@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Restaurant Reservation Page</title>
+  </head>
+  <body>
+    <header>
+      <div class="header_logo">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-utensils-crossed size-10 text-amber-400"
+        >
+          <path
+            d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"
+          ></path>
+          <path
+            d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"
+          ></path>
+          <path d="m2.1 21.8 6.4-6.3"></path>
+          <path d="m19 5-7 7"></path>
+        </svg>
+      </div>
+      <div class="header_text">
+        <h1>La Bella Tavola</h1>
+        <h5>Authentic Italian Cuisine Since 1998</h5>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-star size-4 fill-amber-400 text-amber-400"
+        >
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+          ></path>
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-star size-4 fill-amber-400 text-amber-400"
+        >
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+          ></path>
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-star size-4 fill-amber-400 text-amber-400"
+        >
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+          ></path>
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-star size-4 fill-amber-400 text-amber-400"
+        >
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+          ></path>
+        </svg>
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-star size-4 fill-amber-400 text-amber-400"
+        >
+          <path
+            d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"
+          ></path>
+        </svg>
+        <ul>
+          <li><a href="#"></a>Menu</li>
+          <li><a href="#"></a>Book A Table</li>
+          <li><a href="#"></a>Hours</li>
+          <li><a href="#"></a>Video</li>
+        </ul>
+      </div>
+    </header>
+    <main>
+      <section class="menu">
+        <div class="main_title">
+          <h2>Our Menu</h2>
+          <p>Fresh ingredients, timeless recipes</p>
+        </div>
+        <div class="menu_table_one">
+          <h3>Starters</h3>
+          <hr />
+          <table>
+            <tr>
+              <th>Dish</th>
+              <th>Description</th>
+              <th>Price</th>
+              <th>Available</th>
+            </tr>
+            <tr>
+              <td>Bruschetta</td>
+              <td>Toasted bread with tomatoes & basil</td>
+              <td>$8</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td>Soup of the Day</td>
+              <td>Chef's selection, changes daily</td>
+              <td>$7</td>
+              <td>Yes</td>
+            </tr>
+          </table>
+        </div>
+        <div class="menu_table_two">
+          <h3>Mains</h3>
+          <hr />
+          <table>
+            <tr>
+              <th>Dish</th>
+              <th>Description</th>
+              <th>Price</th>
+              <th>Available</th>
+            </tr>
+            <tr>
+              <td>Burger</td>
+              <td>Juicy beef patty with lettuce & cheese</td>
+              <td>$10</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td>Pizza Margherita</td>
+              <td>Classic tomato, mozzarella & basil</td>
+              <td>$15</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td>Pasta Carbonara</td>
+              <td>Creamy egg sauce with pancetta</td>
+              <td>$12</td>
+              <td>No</td>
+            </tr>
+            <tr>
+              <td>Grilled Salmon</td>
+              <td>Atlantic salmon with lemon butter</td>
+              <td>$18</td>
+              <td>Yes</td>
+            </tr>
+          </table>
+        </div>
+        <div class="menu_table_three">
+          <h3>Desserts</h3>
+          <hr />
+          <table>
+            <tr>
+              <th>Dish</th>
+              <th>Description</th>
+              <th>Price</th>
+              <th>Available</th>
+            </tr>
+            <tr>
+              <td>Tiramisu</td>
+              <td>Classic Italian coffee dessert</td>
+              <td>$9</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <td>Chocolate Lava Cake</td>
+              <td>Warm cake with molten center</td>
+              <td>$10</td>
+              <td>No</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+      <hr />
+      <section class="book_a_table">
+        <div class="book_a_table_title">
+          <h2>Book a Table</h2>
+          <p>Reserve your spot for an unforgettable evening</p>
+        </div>
+        <div class="book_a_table_form">
+          <form
+            action="submit_form"
+            method="post"
+          >
+            <label for="fullname">Full Name</label>
+            <input
+              type="text"
+              placeholder="Jane Smith"
+            />
+            <label for="email">E-mail</label>
+            <input
+              type="email"
+              placeholder="jane@example.com"
+            />
+            <label for="phonenumber">Phone Number</label>
+            <input
+              type="number"
+              placeholder="+1 (555) 000-0000"
+            />
+            <label for="numberofguest">Number of Guests</label>
+            <input
+              type="number"
+              placeholder="2"
+              min="1"
+              max="20"
+            />
+            <label for="date">Date</label>
+            <input
+              type="date"
+              placeholder="mm/dd/yyyy"
+            />
+            <label for="time">Preferred Time</label>
+            <input
+              type="time"
+              placeholder="Select a time"
+            />
+            <label for="text">Special Requests</label>
+            <input
+              type="text"
+              placeholder="Allergies, dietary needs, celebrations, seating preferences…"
+            />
+            <button>Confirm Reservation</button>
+          </form>
+        </div>
+      </section>
+      <hr />
+      <section class="hours">
+        <div class="hours_title">
+          <h2>Opening Hours</h2>
+          <p>We look forward to welcoming you</p>
+        </div>
+        <div class="hours_table">
+          <table>
+            <tr>
+              <th>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-clock size-5 text-amber-400"
+                >
+                  <circle
+                    cx="12"
+                    cy="12"
+                    r="10"
+                  ></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+                <h4>Weekly Schedule</h4>
+              </th>
+            </tr>
+            <tr>
+              <td>Monday - Thursday</td>
+              <td>11:00 AM - 10:00 PM</td>
+            </tr>
+            <tr>
+              <td>Friday -Saturday</td>
+              <td>11:00 AM - 11:30 PM</td>
+            </tr>
+            <tr>
+              <td>Sunday</td>
+              <td>12:00 PM - 9:00 PM</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+      <section class="video">
+        <div class="video_title">
+          <h2>Watch Our Story</h2>
+          <p>A glimpse into our kitchen and atmosphere</p>
+        </div>
+        <div class="video_content_box">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/T9dfP6bC2RY?si=TEtSqkUvRu0YBvyz"
+            title="YouTube video player"
+            frameborder="0"
+            allow="
+              accelerometer;
+              autoplay;
+              clipboard-write;
+              encrypted-media;
+              gyroscope;
+              picture-in-picture;
+              web-share;
+            "
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="footer_text">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-utensils-crossed size-10 text-amber-400"
+        >
+          <path
+            d="m16 2-2.3 2.3a3 3 0 0 0 0 4.2l1.8 1.8a3 3 0 0 0 4.2 0L22 8"
+          ></path>
+          <path
+            d="M15 15 3.3 3.3a4.2 4.2 0 0 0 0 6l7.3 7.3c.7.7 2 .7 2.8 0L15 15Zm0 0 7 7"
+          ></path>
+          <path d="m2.1 21.8 6.4-6.3"></path>
+          <path d="m19 5-7 7"></path>
+        </svg>
+        <h4>La Bella Tavola</h4>
+        <p>
+          Authentic Italian cuisine made with love and the finest ingredients.
+        </p>
+      </div>
+      <div class="footer_contact">
+        <h4>Contact</h4>
+        <ul>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-phone size-4 text-amber-400"
+            >
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+              ></path>
+            </svg>
+            <p>+1 (555) 123-4567</p>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-mail size-4 text-amber-400"
+            >
+              <rect
+                width="20"
+                height="16"
+                x="2"
+                y="4"
+                rx="2"
+              ></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+            <p>hello@labellatavolà.com</p>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-map-pin size-4 text-amber-400"
+            >
+              <path
+                d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+              ></path>
+              <circle
+                cx="12"
+                cy="10"
+                r="3"
+              ></circle>
+            </svg>
+            <p>42 Olive Lane, New York, NY</p>
+          </li>
+        </ul>
+        <ul>
+          <h4>Quick Links</h4>
+          <li><a href="#">Menu</a></li>
+          <li><a href="#">Reservations</a></li>
+          <li><a href="#">Hours</a></li>
+          <li><a href="#">Our Story</a></li>
+        </ul>
+      </div>
+      <hr />
+      <div class="footer_right_reserved">
+        <p>© 2026 La Bella Tavola. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
